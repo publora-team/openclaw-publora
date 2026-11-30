@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "publora": {
+      "url": "https://mcp.publora.com/mcp",
+      "description": "Enable this plugin and sign in to your Publora account with OAuth when OpenClaw asks. No API key needed.",
+      "auth": "oauth",
+      "type": "http"
+    }
+  }
+}

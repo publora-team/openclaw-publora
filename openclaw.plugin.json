@@ -1,0 +1,22 @@
+{
+  "id": "publora",
+  "name": "Publora",
+  "version": "1.0.0",
+  "description": "Draft, schedule and publish social posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through the hosted Publora MCP server.",
+  "categories": [
+    "sales-marketing"
+  ],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "mcpServers": {
+    "publora": {
+      "url": "https://mcp.publora.com/mcp",
+      "description": "Enable this plugin and sign in to your Publora account with OAuth when OpenClaw asks. No API key needed.",
+      "auth": "oauth",
+      "transport": "streamable-http"
+    }
+  }
+}
