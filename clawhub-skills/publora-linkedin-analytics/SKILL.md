@@ -1,8 +1,7 @@
 ---
 name: publora-linkedin-analytics
-description: Analyze LinkedIn performance and manage engagement through Publora. Use when the user asks how a LinkedIn post or account performed (impressions, reach, reactions, comments, reshares, follower growth) or wants to react, comment, reshare or resolve an @mention. Statistics run over the REST API, engagement over MCP tools. Not for creating posts (use linkedin-post). Trigger with "how did my LinkedIn post do", "LinkedIn impressions", "LinkedIn follower growth", "like this LinkedIn post" or "comment on this LinkedIn post".
-version: 1.0.0
-license: MIT
+description: Analyze LinkedIn performance and manage engagement through Publora. Use when the user asks how a LinkedIn post or account performed (impressions, reach, reactions, comments, reshares, follower growth) or wants to react, comment, reshare or resolve an @mention. Statistics run over the REST API, engagement over MCP tools. Not for creating posts (use the publora-linkedin skill). Trigger with "how did my LinkedIn post do", "LinkedIn impressions", "LinkedIn follower growth", "like this LinkedIn post" or "comment on this LinkedIn post".
+version: 1.0.1
 metadata:
   openclaw:
     requires:

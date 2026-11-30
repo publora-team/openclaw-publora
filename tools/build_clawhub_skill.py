@@ -10,9 +10,8 @@ _, fm, body = raw.split("---", 2)
 fm = yaml.safe_load(fm)
 new = {
     "name": dst.name,
-    "description": fm["description"],
+    "description": fm["description"].replace("(use linkedin-post)", "(use the publora-linkedin skill)"),
     "version": version,
-    "license": "MIT",
     "metadata": {"openclaw": {
         "requires": {"env": ["PUBLORA_API_KEY"], "bins": ["curl"]},
         "primaryEnv": "PUBLORA_API_KEY",
