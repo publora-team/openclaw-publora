@@ -180,7 +180,7 @@ Show me:
 
 #### Post Analysis
 ```
-Get detailed stats for my last 5 LinkedIn posts and identify patterns in what content resonates with my audience.
+Get detailed stats for my last 5 LinkedIn posts and identify patterns in what content works best with my audience.
 ```
 
 #### Engagement Campaign

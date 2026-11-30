@@ -24,6 +24,7 @@ new = {
 body = body.replace("- The Publora MCP server (`https://mcp.publora.com/mcp`) connected to your agent; it signs in with OAuth.",
     "- `PUBLORA_API_KEY` set to a Publora API key from [app.publora.com/dashboard/api](https://app.publora.com/dashboard/api) (statistics use the REST API).\n"
     "- For reactions, comments and reshares: the Publora MCP server (`https://mcp.publora.com/mcp`) connected to your agent, see [setup](references/setup.md).")
+body = body.replace("what content resonates with my audience", "what content works best with my audience")
 (dst / "SKILL.md").write_text("---\n" + yaml.safe_dump(new, sort_keys=False, allow_unicode=True, width=1000) + "---" + body)
 setup = dst / "references" / "setup.md"
 s = setup.read_text()
